@@ -1,6 +1,6 @@
 [English](README.md) | [Русский](README-ru.md)
 
-![Screenshot](docs/screnGUI_en.jpg)
+![Screenshot](docs/screnGUI_ru.jpg)
 ![Screenshot](docs/start.cmd.jpg)
 
 <a href="https://www.star-history.com/?repos=sashkann-lang%2Feaglercraft-launcher&type=date&legend=top-left">
