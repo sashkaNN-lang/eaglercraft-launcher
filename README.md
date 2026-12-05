@@ -1,4 +1,4 @@
-[English](README.md) | [Русский](README-ru.md)
+[Русский](README.md)
 
 ![Screenshot](docs/screnGUI_ru.jpg)
 ![Screenshot](docs/start.cmd.jpg)
